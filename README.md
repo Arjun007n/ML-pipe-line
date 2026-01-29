@@ -182,30 +182,7 @@ From the project root directory:
 python main.py
 
 
-Expected output:
+Expected output screenshot/
 
-Warning: 1 duplicate rows found
-CV ROC-AUC: 0.83
-Test Metrics: {'roc_auc': 0.81, 'f1': 0.78}
+<img width="1919" height="602" alt="image" src="https://github.com/user-attachments/assets/f3c7b889-2511-4525-85e1-7b321e282e94" />
 
-✅ Key Outcomes
-
-End-to-end ML pipeline implemented
-
-Robust data validation and cleaning
-
-Meaningful feature engineering
-
-Stable, reproducible training
-
-Production-grade modular codebase
-
-🚀 Future Improvements
-
-Add schema validation using tools like pydantic or great_expectations
-
-Integrate experiment tracking (MLflow)
-
-Add model explainability (SHAP)
-
-Extend pipeline for automated retraining
