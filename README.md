@@ -34,30 +34,49 @@ https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data
 The dataset contains patient medical attributes such as age, cholesterol, blood pressure, and heart rate.
 
 🗂 Project Structure
+
 ML projects/
 │
+
 ├── data/
+
 │   └── raw/
+
 │       └── heart.csv
+
 │
+
 ├── models/
+
 │   └── model.pkl
+
 │
+
 ├── src/
+
 │   ├── __init__.py
+
 │   ├── config.py
+
 │   ├── data_validation.py
+
 │   ├── data_preprocessing.py
+
 │   ├── feature_engineering.py
+
 │   ├── train.py
+
 │   └── evaluate.py
+
 │
+
 └── main.py
 
 
 This modular structure ensures scalability, maintainability, and production readiness.
 
 ⚙️ Pipeline Overview
+
 1️⃣ Data Validation
 
 Before training, the dataset is validated to ensure data quality:
