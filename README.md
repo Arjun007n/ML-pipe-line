@@ -77,7 +77,7 @@ This modular structure ensures scalability, maintainability, and production read
 
 ⚙️ Pipeline Overview
 
-1️⃣ Data Validation
+1️ Data Validation
 
 Before training, the dataset is validated to ensure data quality:
 
@@ -92,7 +92,7 @@ assert TARGET_COL in df.columns
 
 This prevents silent failures and data leakage issues.
 
-2️⃣ Data Cleaning
+2 Data Cleaning
 
 Cleaning is handled separately from validation:
 
@@ -102,7 +102,7 @@ Rows with missing values are dropped
 
 This separation follows clean ML pipeline design principles.
 
-3️⃣ Feature Engineering (4+ Features)
+3️ Feature Engineering (4+ Features)
 
 The following domain-informed features were engineered:
 
@@ -114,7 +114,7 @@ high_bp	Binary indicator for high blood pressure (>140)
 
 These features improve generalization and capture medically meaningful patterns.
 
-4️⃣ Model Selection
+4️ Model Selection
 
 Model Chosen: Random Forest Classifier
 
@@ -128,7 +128,7 @@ Performs well on tabular medical datasets
 
 Reduces variance via ensembling
 
-5️⃣ Cross-Validation
+5️ Cross-Validation
 
 5-fold Stratified Cross-Validation
 
@@ -136,7 +136,7 @@ Preserves class balance in each fold
 
 Ensures stable and reliable performance estimates
 
-6️⃣ Evaluation Metrics
+6️ Evaluation Metrics
 
 Since this is a binary classification problem, the following metrics are used:
 
@@ -149,7 +149,8 @@ Metric	Value
 CV ROC-AUC	0.83
 Test ROC-AUC	0.81
 F1 Score	0.78
-7️⃣ Model Persistence
+
+7️ Model Persistence
 
 The trained model is saved to disk for reuse:
 
@@ -160,7 +161,7 @@ The pipeline automatically creates the required directory if it does not exist.
 
 This ensures deployability and avoids retraining on every run.
 
-8️⃣ Reproducibility
+8️ Reproducibility
 
 To guarantee consistent results:
 
